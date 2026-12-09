@@ -1,0 +1,19 @@
+.claude/settings.json
+  s_59a8d6911c7100::t_67491aad4476d0 17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "19522f30beba40df0a13f998ca9350912240db35",
+  "prompts": {},
+  "sessions": {
+    "s_59a8d6911c7100": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "s_59a8d6911c7100",
+        "model": "unknown"
+      },
+      "human_author": "Abbas Rattansi <rattansi.abbas@gmail.com>"
+    }
+  }
+}
